@@ -1,0 +1,4 @@
+,y_binary,housing_corr,loan_corr
+y_binary,1.00,0.01,-0.00
+housing_corr,0.01,1.00,0.04
+loan_corr,-0.00,0.04,1.00
